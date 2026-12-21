@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Easy4Samsung - برامج لتلفزيون سامسونج</title>
+<meta name="description" content="Nour TV لتلفزيونات Samsung Tizen: قنوات مباشرة، رياضة، أفلام، مسلسلات، دليل برامج، بحث شامل، وإضافة السيرفر من الهاتف بالـQR.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Tahoma,sans-serif;background:#07111f;color:#eef6ff;line-height:1.7}
+a{color:inherit}.wrap{max-width:1180px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:5;background:rgba(7,17,31,.88);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff1f}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}.brand{display:flex;gap:12px;align-items:center;font-size:24px;font-weight:800}.brand img{width:52px;height:52px;border-radius:14px;object-fit:cover}
+.links{display:flex;gap:20px}.links a{text-decoration:none;color:#cbd5e1}
+.hero{padding:72px 0 54px;background:radial-gradient(circle at 15% 10%,#7c3aed66,transparent 34%),radial-gradient(circle at 85% 20%,#0891b266,transparent 36%),linear-gradient(135deg,#07111f,#10233d)}
+.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}
+.badge{display:inline-block;background:#22c55e22;color:#86efac;border:1px solid #22c55e55;padding:5px 14px;border-radius:999px}
+h1{font-size:58px;line-height:1.15;margin:18px 0}h2{font-size:38px;margin:0 0 18px}h3{font-size:23px}
+.lead{font-size:21px;color:#cbd5e1}.btn{display:inline-block;background:linear-gradient(135deg,#2563eb,#7c3aed);padding:15px 26px;border-radius:16px;text-decoration:none;font-weight:800;margin:10px 0 10px 10px;box-shadow:0 16px 40px #2563eb44}
+.btn.secondary{background:#ffffff14;border:1px solid #ffffff2b;box-shadow:none}.note{color:#94a3b8;font-size:15px}
+.tv{background:#0b1626;border:1px solid #ffffff2b;border-radius:26px;padding:16px;box-shadow:0 34px 90px #0009}
+.screen{aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:linear-gradient(135deg,#132a4a,#3b1764);display:grid;grid-template-columns:24% 1fr}
+.side{background:#07111fd9;padding:18px 14px}.side img{width:74px;height:74px;border-radius:18px;object-fit:cover;display:block;margin:auto}
+.menu{margin-top:16px;display:grid;gap:8px;font-size:14px}.menu span{padding:7px 10px;border-radius:10px;background:#ffffff10}.menu .active{background:#2563eb}
+.main{padding:22px}.search{background:#ffffff18;border-radius:999px;padding:9px 16px;color:#cbd5e1}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.tile{border-radius:16px;padding:18px 10px;text-align:center;font-weight:800}
+.t1{background:#2563eb}.t2{background:#16a34a}.t3{background:#db2777}.t4{background:#ea580c}.t5{background:#7c3aed}.t6{background:#0891b2}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card{background:#ffffff14;border-radius:16px;padding:16px;min-height:86px}.card b{display:block}
+section{padding:64px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.box{background:#0d1b2e;border:1px solid #ffffff1c;border-radius:22px;padding:24px}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.shot img{width:100%;border-radius:16px;display:block}.shot{background:#0d1b2e;border:1px solid #ffffff1c;border-radius:24px;padding:18px}
+.mock{aspect-ratio:16/9;border-radius:16px;background:linear-gradient(135deg,#10233d,#25124d);padding:20px;overflow:hidden}
+.row{display:flex;justify-content:space-between;background:#ffffff12;border-radius:12px;padding:10px 14px;margin:9px 0}.row.focus{outline:3px solid #38bdf8}
+.guide{display:grid;grid-template-columns:28% 1fr;gap:10px;margin:10px 0}.track{position:relative;background:#ffffff12;border-radius:10px;min-height:42px}.block{position:absolute;top:5px;bottom:5px;border-radius:8px;background:#2563eb;padding:4px 8px;font-size:13px}
+ol li,ul li{margin:8px 0}.keys{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.key{background:#0d1b2e;border:1px solid #ffffff1c;border-radius:16px;padding:16px}
+footer{padding:34px 0;color:#94a3b8;border-top:1px solid #ffffff1c;text-align:center}
+@media(max-width:820px){.heroGrid,.grid,.shots{grid-template-columns:1fr}h1{font-size:42px}.links{display:none}.keys{grid-template-columns:1fr}}
+@media(max-width:560px){html,body{overflow-x:hidden}.wrap{padding:0 16px}.nav{padding:10px 0}.brand{font-size:20px}.brand img{width:42px;height:42px}.hero{padding:38px 0 34px}.heroGrid{gap:26px}h1{font-size:32px;line-height:1.3}h2{font-size:26px}h3{font-size:20px}.lead{font-size:17px}.btn{display:block;text-align:center;margin:10px 0;padding:15px 18px;font-size:16px;word-break:break-word}section{padding:38px 0}.box,.shot{padding:18px;border-radius:18px}.tiles{grid-template-columns:repeat(2,1fr);gap:9px}.tile{padding:13px 6px;font-size:14px}.cards{grid-template-columns:1fr}.main{padding:14px}.side{padding:10px 7px}.side img{width:46px;height:46px}.menu{font-size:11px;gap:5px}.menu span{padding:5px 6px}.search{font-size:13px;padding:7px 11px}.tv{padding:10px;border-radius:20px}img{max-width:100%}footer{padding:26px 16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand"><img src="icon.jpg" alt="Easy4Samsung">Easy4Samsung</div><nav class="links"><a href="#download">التحميل</a><a href="#screens">صور البرنامج</a><a href="#features">المميزات</a><a href="#how">طريقة الاستخدام</a></nav></div></header>
+<main>
+<div class="hero"><div class="wrap heroGrid">
+<div>
+<span class="badge">أحدث نسخة: 1.13.14</span>
+<h1>قنواتك وأفلامك ومسلسلاتك على تلفزيون سامسونج</h1>
+<p class="lead">Nour TV برنامج لتلفزيونات Samsung Tizen، بيجمع القنوات المباشرة والرياضة والأفلام والمسلسلات ودليل البرامج في واجهة عربية سهلة بالريموت.</p>
+<a class="btn" href="https://github.com/Amedeo2027/nour-tv/releases/download/v1.13.14/Nour-TV-1.13.14.wgt">تحميل أحدث نسخة 1.13.14</a>
+<a class="btn secondary" href="#how">طريقة الاستخدام</a>
+<p class="note">البرنامج لا يحتوي على قنوات أو اشتراك. لازم يكون عندك سيرفر أو رابط M3U خاص بيك.</p>
+</div>
+<div class="tv"><div class="screen">
+<div class="side"><img src="icon.jpg" alt=""><div class="menu"><span class="active">Home</span><span>Live TV</span><span>Sport</span><span>Movies</span><span>Series</span><span>TV Guide</span><span>Favorites</span><span>Settings</span></div></div>
+<div class="main"><div class="search">⌕ Search channels and programmes</div>
+<div class="tiles"><div class="tile t1">Live TV</div><div class="tile t2">Sport</div><div class="tile t3">Kids</div><div class="tile t4">News</div><div class="tile t5">TV Guide</div><div class="tile t6">Favorites</div></div>
+<div class="cards"><div class="card"><b>Live now</b>قنواتك المفضلة</div><div class="card"><b>Sport today</b>مباريات اليوم</div><div class="card"><b>Movies</b>أكمل المشاهدة</div></div>
+</div></div></div>
+</div></div>
+
+<section id="download"><div class="wrap">
+<h2>تحميل أحدث نسخة</h2>
+<div class="box"><h3>Nour TV 1.13.14</h3><p>ملف التثبيت لتلفزيونات Samsung Tizen بصيغة WGT. البرنامج بيفحص التحديثات وينبهك لو نزلت نسخة أحدث.</p>
+<a class="btn" href="https://github.com/Amedeo2027/nour-tv/releases/download/v1.13.14/Nour-TV-1.13.14.wgt">تحميل Nour-TV-1.13.14.wgt</a>
+<p class="note">التثبيت يحتاج تفعيل Developer Mode وتوقيع البرنامج بشهادة سامسونج للمطورين، حسب طريقة التثبيت اللي بتستخدمها.</p></div>
+</div></section>
+
+<section id="quran"><div class="wrap">
+<h2>مشغل القرآن ومواقيت الصلاة</h2>
+<div class="box"><h3>Quran Prayer TV 1.1.1</h3><p>قرآن بصوت شيوخ معروفين، الآية بالعربي مع ترجمة إيطالي، مواقيت الصلاة والأذان، وإذاعة القرآن الكريم من القاهرة، لتلفزيونات Samsung Tizen.</p>
+<a class="btn" href="https://github.com/Amedeo2027/quran-prayer-tv/releases/download/v1.1.1/QuranPrayerTV-v1.1.1.wgt">تحميل QuranPrayerTV-v1.1.1.wgt</a></div>
+<div class="box"><h3>Amedeo Launcher 0.38.0</h3><p>لانشر لتلفزيونات Samsung Tizen: ثيمات وخلفيات، مواقيت صلاة وأذان، طقس، وروابط سريعة.</p>
+<a class="btn" href="https://github.com/Amedeo2027/amedeo-launcher/releases/download/v0.38.0/Amedeo-Launcher-0.38.0.wgt">تحميل Amedeo-Launcher-0.38.0.wgt</a></div>
+</div></section>
+
+<section id="kishk"><div class="wrap">
+<h2>خطب الشيخ عبد الحميد كشك</h2>
+<div class="box"><img src="kishk.jpg" alt="الشيخ عبد الحميد كشك" style="width:160px;border-radius:18px"><h3>Kishk TV 1.0.2</h3><p>384 خطبة صوتية للشيخ عبد الحميد كشك رحمه الله، مع بحث ومفضلة واستئناف من مكان ما وقفت، لتلفزيونات Samsung Tizen.</p>
+<a class="btn" href="https://github.com/Amedeo2027/kishk-tv/releases/download/v1.0.2/Kishk-TV-1.0.2.wgt">تحميل Kishk-TV-1.0.2.wgt</a></div>
+</div></section>
+
+<section id="deedat"><div class="wrap">
+<h2>الشيخ أحمد ديدات</h2>
+<div class="box"><img src="deedat.jpg" alt="الشيخ أحمد ديدات" style="width:160px;border-radius:18px"><h3>Deedat TV 1.0.2</h3><p>130 محاضرة ومناظرة فيديو مترجمة للشيخ أحمد ديدات رحمه الله، مع بحث ومفضلة واستئناف من مكان ما وقفت، لتلفزيونات Samsung Tizen.</p>
+<a class="btn" href="https://github.com/Amedeo2027/deedat-tv/releases/download/v1.0.2/Deedat-TV-1.0.2.wgt">تحميل Deedat-TV-1.0.2.wgt</a></div>
+</div></section>
+
+<section id="screens"><div class="wrap">
+<h2>صور من واجهة البرنامج</h2>
+<div class="shots">
+<div class="shot"><img src="home.jpg" alt="Nour TV Home"><h3>الشاشة الرئيسية</h3><p>القنوات والرياضة والأطفال والأخبار والمفضلة في مكان واحد.</p></div>
+<div class="shot"><img src="live.jpg" alt="Nour TV Live TV"><h3>القنوات المباشرة</h3><p>المجموعات مرتبة وعدد قنوات كل مجموعة ظاهر جنبها.</p></div>
+<div class="shot"><img src="movie.jpg" alt="Nour TV Movies"><h3>تفاصيل الأفلام</h3><p>بوستر وقصة وتقييم ومدة وممثلين قبل التشغيل.</p></div>
+<div class="shot"><img src="series.jpg" alt="Nour TV Series"><h3>المسلسلات</h3><p>أكمل المشاهدة من آخر مكان وقفت عنده.</p></div>
+</div></div></section>
+
+<section id="features"><div class="wrap">
+<h2>المميزات</h2>
+<div class="grid">
+<div class="box"><h3>إضافة السيرفر بالهاتف</h3><p>امسح QR من التلفزيون واملأ بيانات السيرفر من هاتفك، والبرنامج يضيفه لوحده.</p></div>
+<div class="box"><h3>قنوات ومجموعات</h3><p>Live TV وSport وKids وNews والمفضلة ومجموعات خاصة، مع إخفاء قنوات +18 افتراضيًا.</p></div>
+<div class="box"><h3>أفلام ومسلسلات</h3><p>بحث شامل، تفاصيل، مفضلة، وأكمل المشاهدة من آخر مكان وقفت عنده.</p></div>
+<div class="box"><h3>دليل وتذكير وتسجيل</h3><p>دليل برامج، تذكير قبل البرنامج، Catch-up وتسجيل DVR لو السيرفر بيدعم الأرشيف.</p></div>
+<div class="box"><h3>نسخ احتياطي</h3><p>احفظ السيرفرات والإعدادات والمفضلة على هاتفك بالـQR واسترجعها بعد التثبيت.</p></div>
+<div class="box"><h3>مستخدمين وقفل</h3><p>مستخدمين منفصلين، قفل مجموعات برقم سري، وترتيب يدوي للمفضلة.</p></div>
+</div></div></section>
+
+<section id="how"><div class="wrap">
+<h2>طريقة الاستخدام</h2>
+<div class="grid">
+<div class="box"><h3>1. التثبيت</h3><ol><li>فعّل Developer Mode على تلفزيون سامسونج.</li><li>وقّع ملف WGT بشهادة المطورين.</li><li>ثبّت البرنامج على التلفزيون.</li><li>لو التثبيت فوق نسخة قديمة فشل، احذف القديمة الأول وبعدين ثبّت الجديدة.</li></ol></div>
+<div class="box"><h3>2. إضافة السيرفر</h3><ol><li>افتح Nour TV واختار إضافة سيرفر بالتليفون QR.</li><li>امسح الكود بكاميرا الهاتف.</li><li>اكتب اسم السيرفر والهوست واسم المستخدم وكلمة المرور، أو الصق رابط M3U.</li><li>دوس إرسال إلى التلفزيون واستنى القنوات تحمل.</li></ol></div>
+<div class="box"><h3>3. المشاهدة</h3><ol><li>اختار Live TV أو Sport أو Movies أو Series.</li><li>اتحرك بالأسهم ودوس ENTER للاختيار.</li><li>استخدم البحث للوصول السريع لقناة أو فيلم أو مسلسل.</li><li>افتح قائمة القناة للمفضلة والتسجيل والتذكير والمجموعات الخاصة.</li></ol></div>
+</div>
+</div>
+</div></section>
+</main>
+<footer>Easy4Samsung · برامج لتلفزيونات Samsung Tizen</footer>
+</body>
+</html>
